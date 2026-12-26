@@ -1,0 +1,66 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*secret*
+*credential*
+*token*
+
+# Logs, dumps and personal notes
+*.log
+*.dmp
+*.mdmp
+CLAUDE.md
+.claude/
+notes/
+
+# Local calibration and screenshots
+positions.json
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# Game files, saves and other large binaries (never redistribute)
+*.exe
+*.dll
+*.package
+*.package.*
+*.spo
+*.bin
+*.zip
+*.7z
+*.rar
+
+# Build outputs
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+build/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# Third-party name registries (clone separately)
+smfx/
+
+# Editors and OS
+.idea/
+.vscode/
+.vs/
+Thumbs.db
+Desktop.ini
+.DS_Store
