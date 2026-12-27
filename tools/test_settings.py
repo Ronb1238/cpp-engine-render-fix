@@ -1,8 +1,8 @@
-"""Bot-friendly cheats as data edits in Data\\PatchData.package (no exe or memory changes).
+"""Test settings for the bot, applied as data edits in Data\\PatchData.package (no exe or memory changes).
 
-usage:  python -P apply_cheats.py check    -> show current values, change nothing
-        python -P apply_cheats.py apply    -> back up PatchData.package (once) and apply
-Spore must be closed for 'apply'. Undo: copy PatchData.package.before-cheats back over it.
+usage:  python -P test_settings.py check    -> show current values, change nothing
+        python -P test_settings.py apply    -> back up PatchData.package (once) and apply
+Spore must be closed for 'apply'. Undo: copy PatchData.package.before-test-settings back over it.
 Set SPORE_DATA to the game's Data folder unless this repo sits inside the Spore folder.
 """
 import os, shutil, sys
@@ -11,7 +11,7 @@ import spore_tools as st
 
 DATA = os.environ.get('SPORE_DATA', os.path.join(HERE, '..', '..', 'Data'))
 PD = os.path.join(DATA, 'PatchData.package')
-BACKUP = os.path.join(DATA, 'PatchData.package.before-cheats')
+BACKUP = os.path.join(DATA, 'PatchData.package.before-test-settings')
 
 # property ids (from SporeModder FX reg_property.txt)
 st.PROP_NAMES.update({
