@@ -114,6 +114,6 @@ Install the libraries with `python -m pip install -r tools/requirements.txt`. Th
 
 ## How this was made
 
-I wrote the original bot, defined the problem, supplied the save files and ran every test in the game. The reverse engineering, the C++ code, the analysis tools and the current bot were developed with an AI assistant, Claude.
+I found the problem, wrote the original bot, led the investigation and ran every test in the game. The probe, the fix and the analysis tools were built with the help of an AI coding assistant.
 
 This is an unofficial fan project and is not affiliated with Electronic Arts or Maxis. It contains no game files.
