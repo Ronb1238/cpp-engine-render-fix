@@ -104,7 +104,7 @@ Run these with the game open in a window. The bot also needs two small pictures 
 
 Install the libraries with `python -m pip install -r tools/requirements.txt`. The disassembly tools expect a decrypted copy of the game's program file named `SporeApp_unpacked.exe` in `tools/`, which is not included. The data tools read the game's `Data` folder from the `SPORE_DATA` environment variable.
 
-`tools/apply_cheats.py` edits the game's data to remove tool cooldowns and costs for the bot. It makes a backup first, and running it with `check` only shows the current values.
+`tools/test_settings.py` applies test settings for the bot: it edits the game's data to remove tool cooldowns and costs, so long test runs are not slowed down. It makes a backup first, and running it with `check` only shows the current values.
 
 ## Known limits
 
