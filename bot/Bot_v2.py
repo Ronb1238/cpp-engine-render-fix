@@ -61,7 +61,7 @@ PLANET_LOAD_WAIT = 2.0     # seconds to wait after zooming in, so the planet vie
                            # the bot looks at it (Bot.py waited 1.0)
 ZOOM_WHEEL_NOTCHES = 5     # method 4
 
-# Game speed-up (Cheat Engine speedhack). All the in-game times above and below (zoom, flying, waits
+# Game speed-up (the game runs sped up with a speed tool). All the in-game times above and below (zoom, flying, waits
 # for animations and menus) are written for normal speed and get divided by this.
 # 1 = normal speed. Never shorter than MIN_GAME_WAIT, so the game still notices each key/click.
 GAME_SPEED = 10
